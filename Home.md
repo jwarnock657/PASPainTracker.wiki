@@ -11,6 +11,9 @@ as well as to give access to resources and advice on how to deal with chronic pa
 3) PAS Pain Diary that allows the user to create and manage a database of detailed records of experienced pain attacks and incidents.
 4) Ability to export stored records as an ordered PDF file to be shared with a doctor.
 
+## License
+This is an open source project under the GNU General Public License v3.0.  
+
 ## Team Organisation
 Project Manager / Chief Architect: Kacper Beisert  
 Customer Liaison:  Jack Warnock  
